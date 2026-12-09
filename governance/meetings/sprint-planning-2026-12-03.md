@@ -19,3 +19,4 @@ Attending:
 
 - **Sprints 9 to 12:** created and confirmed on 3 Dec, inclusive. The load is lighter than the previous sprints, so the team can catch up. Assignments stay as they are; nobody needs extra tasks.
 - **Urgent work and bugs:** nothing new to pull into these sprints. The delay from the previous sprint stays catch-up on the existing tasks.
+- **Ultimatum for Thomas:** stop spreading the work, and finish the read-only console once and for all by 6 Dec. Three days, given that it was supposedly already working.
